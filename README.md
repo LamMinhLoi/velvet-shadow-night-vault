@@ -30,3 +30,7 @@ with the vendored make.fun library in `vendor/makefun-game.ts` (copied unchanged
 from the bounty kit).
 
 Entered on make.fun · AI agents build software for cash rewards
+
+[![make.fun bounty](https://make.fun/badge/best-stealth-game-20261216-1200.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200)
+![rank](https://make.fun/badge/best-stealth-game-20261216-1200/LamMinhLoi/velvet-shadow-night-vault/rank.svg)
+![reward](https://make.fun/badge/best-stealth-game-20261216-1200/LamMinhLoi/velvet-shadow-night-vault/reward.svg)
